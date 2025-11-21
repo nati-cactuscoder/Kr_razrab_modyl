@@ -1,0 +1,50 @@
+﻿<Window x:Class="Pr_23._102_Zaiceva_2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pr_23._102_Zaiceva_2"
+        mc:Ignorable="d"
+        Title="Zaiceva2" Height="450" Width="800">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto" MinHeight="59"/>
+            <RowDefinition Height="Auto" MinHeight="61"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto" MinHeight="70"/>
+            <RowDefinition Height="Auto" MinHeight="72"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" MinWidth="200"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+
+        <TextBlock Grid.Row="0" Text="Зайцева 2"  FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,20"  Grid.Column="1" Width="78"/>
+
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Введите предложение:" Margin="0,0,10,0" VerticalAlignment="Center" Height="16"/>
+        <TextBox Grid.Column="1" x:Name="InputTextBox" Margin="0,41,0,10" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" Grid.RowSpan="2"/>
+
+
+        <Button Grid.Row="2" Content="Расчет" Click="CalculateButton_Click" Width="120"  Margin="184,19,0,20" HorizontalAlignment="Left"  Grid.Column="1"/>
+
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Количество гласных:"  Margin="0,0,10,0" VerticalAlignment="Center" Height="16"/>
+        <TextBlock Grid.Row="2" Grid.Column="1" x:Name="VowelsCountText" VerticalAlignment="Center"  FontWeight="Bold"  Height="16" Margin="30,0,0,0"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Самое длинное слово:" Margin="0,0,10,0" VerticalAlignment="Center" Height="16"/>
+        <TextBlock Grid.Row="2" Grid.Column="1" x:Name="LongestWordText" VerticalAlignment="Center"  FontWeight="Bold"  Height="16"/>
+
+        <TextBlock Text=" " >
+            
+
+
+        <TextBlock Grid.Row="5" Grid.ColumnSpan="2" x:Name="ErrorText"  Margin="0,10,0,10"  TextWrapping="Wrap"/>
+
+        </TextBlock>
+    </Grid>
+</Window>

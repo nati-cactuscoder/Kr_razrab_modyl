@@ -1,0 +1,3 @@
+C:\Учеба\КС\Pr-23.102_Zaiceva_2\Pr-23.102_Zaiceva_2\obj\Debug\Pr-23.102_Zaiceva_2.csproj.AssemblyReference.cache
+C:\Учеба\КС\Pr-23.102_Zaiceva_2\Pr-23.102_Zaiceva_2\obj\Debug\App.g.cs
+C:\Учеба\КС\Pr-23.102_Zaiceva_2\Pr-23.102_Zaiceva_2\obj\Debug\Pr-23.102_Zaiceva_2_MarkupCompile.cache
